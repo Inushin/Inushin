@@ -77,8 +77,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Inushin&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true&show=prs_merged,prs_merged_percentage" alt="Estadísticas de GitHub: PRs fusionados en todos los repositorios">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inushin&layout=compact&theme=transparent&hide_border=true&langs_count=8&hide=html,css" alt="Lenguajes más usados">
+[🔀 Ver todos mis PRs fusionados](https://github.com/search?q=author%3AInushin+is%3Apr+is%3Amerged&type=pullrequests)
 
 [![Racha de contribuciones](https://streak-stats.demolab.com?user=Inushin&theme=transparent&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
