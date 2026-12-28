@@ -77,8 +77,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-sage-six-40.vercel.app/api?username=Inushin&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage" alt="Estadísticas de GitHub">
-<img height="170" src="https://github-readme-stats-sage-six-40.vercel.app/api/top-langs/?username=Inushin&layout=compact&theme=transparent&hide_border=true&langs_count=8&hide=html,css" alt="Lenguajes más usados">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Inushin&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true&show=prs_merged,prs_merged_percentage" alt="Estadísticas de GitHub: PRs fusionados en todos los repositorios">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inushin&layout=compact&theme=transparent&hide_border=true&langs_count=8&hide=html,css" alt="Lenguajes más usados">
 
 [![Racha de contribuciones](https://streak-stats.demolab.com?user=Inushin&theme=transparent&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
