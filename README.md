@@ -64,8 +64,6 @@
 
 | Proyecto | Qué hace | Stack |
 |:--|:--|:--|
-| [VeterinApp](https://github.com/Inushin/VeterinApp) | Aplicación para gestión veterinaria | Desarrollo activo |
-| [veterinappBeta](https://github.com/Inushin/veterinappBeta) | Versión beta y laboratorio de evolución de VeterinApp | TypeScript |
 | [Knekro Astro V2](https://github.com/Inushin/Knekro-Astro-V2) | Evolución de un sitio construido con Astro | Astro, CSS |
 | [KuroShi Tec](https://kuroshitec.com/) | Landing profesional para KuroShi Tec | Astro |
 | [dockerOdooSymfonySSL](https://github.com/Inushin/dockerOdooSymfonySSL) | Odoo + Nginx + PostgreSQL + Symfony con HTTPS automático | Docker, Odoo, PostgreSQL, Certbot |
@@ -77,7 +75,6 @@
 
 <div align="center">
 
-[🔀 Ver todos mis PRs fusionados](https://github.com/search?q=author%3AInushin+is%3Apr+is%3Amerged&type=pullrequests)
 
 [![Racha de contribuciones](https://streak-stats.demolab.com?user=Inushin&theme=transparent&hide_border=true&locale=es&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
 
